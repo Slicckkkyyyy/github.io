@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easy-math</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Кнопка переключения темы -->
+<div class="theme-toggle">
+    <button class="theme-btn" id="themeToggle">
+        <span class="theme-icon">🌙</span>
+        <span class="theme-text">Тёмная тема</span>
+    </button>
+</div>
+    <header>
+        <div class="container header-container">
+            <div class="logo-container">
+                <a href="#" class="logo-link" data-section="about">
+                    <span class="logo-text">easy-math</span>
+                    <span class="logo-dot">.</span>
+                </a>
+            </div>
+            <div class="header-content">
+                <h1>ЕГЭ по Профильной Математике: Полная Подготовка</h1>
+                <nav>
+                    <ul>
+                        <li><a href="#" class="nav-link active" data-section="home">ГЛАВНАЯ</a></li>
+                        <li><a href="#" class="nav-link" data-section="theory">ТЕОРИЯ</a></li>
+                        <li><a href="#" class="nav-link" data-section="tasks">ЗАДАНИЯ</a></li>
+                        <li><a href="#" class="nav-link" data-section="practice">ПРОБНИКИ</a></li>
+                        <li><a href="#" class="nav-link" data-section="forum">ФОРУМ</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Главная страница -->
+        <section id="home-page" class="content-section active">
+            <div class="hero-section">
+                <h2>Добро пожаловать на платформу подготовки к ЕГЭ по профильной математике!</h2>
+                <p class="hero-text">Ваш надежный помощник в достижении высоких баллов на экзамене</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3>Теория</h3>
+                    <p>Полные и структурированные материалы по всем темам ЕГЭ. От простого к сложному.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✏️</div>
+                    <h3>Практика</h3>
+                    <p>Тысячи заданий с автоматической проверкой и подробными решениями.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Пробники</h3>
+                    <p>Регулярные пробные варианты в формате реального ЕГЭ с системой оценивания.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💬</div>
+                    <h3>Форум</h3>
+                    <p>Общение с единомышленниками и помощь от опытных преподавателей.</p>
+                </div>
+            </div>
+            <!-- Секция "О нас" -->
+<section id="about-page" class="content-section">
+    <div class="about-hero">
+        <h2>О проекте easy-math</h2>
+        <p class="about-subtitle">Делаем математику простой и понятной</p>
+    </div>
+    
+    <div class="about-content">
+        <div class="about-card">
+            <h3>Наша миссия</h3>
+            <p>Мы создали платформу easy-math, чтобы помочь каждому ученику подготовиться к ЕГЭ по профильной математике без стресса и лишних сложностей. Наша цель — сделать качественное образование доступным для всех.</p>
+        </div>
+        
+        <div class="about-card">
+            <h3>Что мы предлагаем</h3>
+            <ul>
+                <li>Полные теоретические материалы по всем темам</li>
+                <li>Практические задания с автоматической проверкой</li>
+                <li>Пробные варианты в формате реального ЕГЭ</li>
+                <li>Форум для общения и помощи</li>
+                <li>Поддержка опытных преподавателей</li>
+            </ul>
+        </div>
+        
+        <div class="about-card">
+            <h3>Наши преимущества</h3>
+            <ul>
+                <li>Понятные объяснения сложных тем</li>
+                <li>Индивидуальный подход к каждому ученику</li>
+                <li>Актуальные материалы на основе последних изменений ЕГЭ</li>
+                <li>Удобный интерфейс и навигация</li>
+            </ul>
+        </div>
+        
+        <div class="about-card">
+            <h3>Контакты</h3>
+            <p>📧 Email: info@easy-math.ru</p>
+            <p>📱 Telegram: @easy_math_support</p>
+            <p>📘 ВКонтакте: vk.com/easymath</p>
+            <p>📺 YouTube: youtube.com/@easy-math</p>
+        </div>
+    </div>
+    
+        <div class="about-team">
+            <h3>Наша команда</h3>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-avatar">👩‍🏫</div>
+                    <h4>Анна Петрова</h4>
+                    <p>Ведущий преподаватель, эксперт ЕГЭ</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">👨‍🏫</div>
+                    <h4>Дмитрий Смирнов</h4>
+                    <p>Разработчик образовательных программ</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">👩‍💻</div>
+                    <h4>Елена Волкова</h4>
+                    <p>Технический директор</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">👨‍🎓</div>
+                    <h4>Михаил Иванов</h4>
+                    <p>Куратор, 100 баллов на ЕГЭ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+            <div class="stats-section">
+                <h3>Наши достижения</h3>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">5000+</div>
+                        <div class="stat-label">учеников</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">85</div>
+                        <div class="stat-label">средний балл</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">150+</div>
+                        <div class="stat-label">видеоуроков</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">поддержка</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <h3>Начни подготовку прямо сейчас!</h3>
+                <p>Выберите интересующий раздел в меню выше и приступайте к изучению</p>
+            </div>
+        </section>
+
+        <section id="theory-material" class="content-section">
+            <h2>Теоретический материал</h2>
+            <p>Здесь вы найдете исчерпывающие объяснения всех тем, необходимых для успешной сдачи ЕГЭ по профильной математике. Мы разбираем каждую тему от основ до самых сложных аспектов.</p>
+            
+            <h3>1. Алгебра</h3>
+            <p>Раздел включает:</p>
+            <ul>
+                <li>Уравнения и неравенства (линейные, квадратные, показательные, логарифмические, иррациональные, тригонометрические)</li>
+                <li>Системы уравнений и неравенств</li>
+                <li>Степени и корни</li>
+                <li>Логарифмы</li>
+                <li>Прогрессии (арифметическая и геометрическая)</li>
+                <li>Элементы комбинаторики, теории вероятностей и статистики</li>
+            </ul>
+
+            <h3>2. Геометрия</h3>
+            <p>Раздел включает:</p>
+            <ul>
+                <li>Планиметрия: Треугольники, четырехугольники, окружности, их свойства и площади.</li>
+                <li>Стереометрия: Многогранники, тела вращения (пирамида, призма, куб, шар, конус, цилиндр), их объемы и площади поверхностей.</li>
+            </ul>
+
+            <h3>3. Начала анализа</h3>
+            <p>Раздел включает:</p>
+            <ul>
+                <li>Функции и их свойства</li>
+                <li>Производная и ее применение (исследование функций, построение графиков)</li>
+                <li>Первообразная и интеграл (основы)</li>
+                <li>Пределы</li>
+            </ul>
+        </section>
+
+        <section id="practical-tasks" class="content-section">
+            <h2>Практические задания</h2>
+            <p>На каждом этапе обучения вы сможете закрепить теорию на практике. Мы предлагаем задания различной сложности, максимально приближенные к формату ЕГЭ.</p>
+            <ul>
+                <li><strong>Часть 1:</strong> Базовые задания на проверку основных навыков.</li>
+                <li><strong>Часть 2:</strong> Задания повышенной сложности, требующие более глубокого понимания материала.</li>
+            </ul>
+            <p>Полный список заданий разделен по темам для удобного повторения.</p>
+        </section>
+
+        <section id="mock-tests" class="content-section">
+            <h2>Пробные варианты</h2>
+            <p>Регулярно проходите тестирование, чтобы оценить свой прогресс и привыкнуть к условиям экзамена. Наши пробные варианты составлены на основе актуальных демоверсий ЕГЭ.</p>
+        </section>
+
+        <section id="discussion-forum" class="content-section">
+            <h2>Форум для обсуждения</h2>
+            <p>Задавайте вопросы, делитесь опытом и помогайте другим ученикам. На нашем форуме вы всегда можете получить помощь и найти единомышленников.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <a href="#">О проекте</a>
+                    <a href="#">Помощь</a>
+                    <a href="#">Контакты</a>
+                    <a href="#">Политика конфиденциальности</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" title="Telegram">📱</a>
+                    <a href="#" title="VK">📘</a>
+                    <a href="#" title="YouTube">📺</a>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <p>Подготовка к ЕГЭ по профильной математике © 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
