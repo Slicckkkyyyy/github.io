@@ -1,0 +1,133 @@
+// Переключение темы
+document.addEventListener('DOMContentLoaded', () => {
+    const themeToggle = document.getElementById('themeToggle');
+    const themeIcon = document.querySelector('.theme-icon');
+    const themeText = document.querySelector('.theme-text');
+    
+    // Проверяем сохраненную тему в localStorage
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'dark') {
+        document.body.classList.add('dark-theme');
+        if (themeIcon) themeIcon.textContent = '☀️';
+        if (themeText) themeText.textContent = 'Светлая тема';
+    }
+    
+    // Обработчик для кнопки темы
+    if (themeToggle) {
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark-theme');
+            
+            if (document.body.classList.contains('dark-theme')) {
+                if (themeIcon) themeIcon.textContent = '☀️';
+                if (themeText) themeText.textContent = 'Светлая тема';
+                localStorage.setItem('theme', 'dark');
+            } else {
+                if (themeIcon) themeIcon.textContent = '🌙';
+                if (themeText) themeText.textContent = 'Тёмная тема';
+                localStorage.setItem('theme', 'light');
+            }
+        });
+    }
+    
+    // Навигация по вкладкам
+    const navLinks = document.querySelectorAll('.nav-link');
+    const contentSections = document.querySelectorAll('.content-section');
+    
+    // Обработка клика по логотипу (О нас)
+    const logoLink = document.querySelector('.logo-link');
+    if (logoLink) {
+        logoLink.addEventListener('click', (e) => {
+            e.preventDefault();
+            
+            // Убираем активный класс со всех ссылок навигации
+            navLinks.forEach(nav => nav.classList.remove('active'));
+            
+            // Скрываем все секции
+            contentSections.forEach(section => section.classList.remove('active'));
+            
+            // Показываем секцию "О нас"
+            const aboutSection = document.getElementById('about-page');
+            if (aboutSection) {
+                aboutSection.classList.add('active');
+            }
+        });
+    }
+
+    // Обработка кликов по ссылкам навигации
+    navLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+            e.preventDefault();
+
+            // Убираем активный класс со всех ссылок
+            navLinks.forEach(nav => nav.classList.remove('active'));
+            // Добавляем активный класс к нажатой ссылке
+            link.classList.add('active');
+
+            // Скрываем все секции
+            contentSections.forEach(section => section.classList.remove('active'));
+
+            // Показываем соответствующую секцию
+            const targetSectionId = link.dataset.section;
+            
+            let actualSectionId;
+            if (targetSectionId === 'home') {
+                actualSectionId = 'home-page';
+            } else if (targetSectionId === 'theory') {
+                actualSectionId = 'theory-material';
+            } else if (targetSectionId === 'tasks') {
+                actualSectionId = 'practical-tasks';
+            } else if (targetSectionId === 'practice') {
+                actualSectionId = 'mock-tests';
+            } else if (targetSectionId === 'forum') {
+                actualSectionId = 'discussion-forum';
+            } else if (targetSectionId === 'about') {
+                actualSectionId = 'about-page';
+            }
+
+            if (actualSectionId) {
+                const targetSection = document.getElementById(actualSectionId);
+                if (targetSection) {
+                    targetSection.classList.add('active');
+                }
+            }
+        });
+    });
+
+    // Активировать первый раздел при загрузке страницы (Главная)
+    if (navLinks.length > 0) {
+        // Проверяем, есть ли сохраненная секция
+        const lastSection = localStorage.getItem('lastSection');
+        if (lastSection) {
+            const savedLink = Array.from(navLinks).find(link => link.dataset.section === lastSection);
+            if (savedLink) {
+                savedLink.click();
+            } else {
+                navLinks[0].click();
+            }
+        } else {
+            navLinks[0].click();
+        }
+    }
+
+    // Сохраняем последнюю открытую секцию
+    navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            const sectionId = link.dataset.section;
+            localStorage.setItem('lastSection', sectionId);
+        });
+    });
+});
+
+// Добавляем плавный скролл для якорей (если есть)
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+            target.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        }
+    });
+});
